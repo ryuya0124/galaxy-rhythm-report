@@ -9,7 +9,7 @@
     "deploy": "pnpm run build && wrangler deploy"
   },
   "devDependencies": {
-    "prettier": "3.10.1",
+    "prettier": "3.10.3",
     "wrangler": "^4.176.0"
   },
   "engines": {
