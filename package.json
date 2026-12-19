@@ -10,15 +10,15 @@
   },
   "devDependencies": {
     "prettier": "3.10.1",
-    "wrangler": "^4.173.1"
+    "wrangler": "^4.176.0"
   },
   "engines": {
-    "node": "^26.15.0"
+    "node": "^26.15.1"
   },
   "description": "音ゲー32アプリ・103条件の判定幅を検索して比較できるレポート",
   "repository": {
     "type": "git",
     "url": "https://github.com/ryuya0124/galaxy-rhythm-report.git"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
